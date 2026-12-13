@@ -6,7 +6,7 @@ Pendahuluan
 
 Kebijakan privasi ini menjelaskan bagaimana aplikasi Android NusaVpn mengakses, mengumpulkan, menggunakan, membagikan, dan menghapus data pengguna.
 
-NusaVpn dikelola oleh [nama developer, sama persis dengan yang tampil di Google Play] ("kami"). Harap baca kebijakan ini sebelum menggunakan aplikasi.
+NusaVpn dikelola oleh [nxprojects, sama persis dengan yang tampil di Google Play] ("kami"). Harap baca kebijakan ini sebelum menggunakan aplikasi.
 
 Penggunaan VpnService
 
@@ -76,7 +76,7 @@ Sesuai Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi, Anda 
 - menarik persetujuan
 - mengajukan keberatan atau meminta pembatasan pemrosesan
 
-Kirim permintaan ke [email kontak]. Kami akan menanggapinya dalam jangka waktu yang diatur undang-undang.
+Kirim permintaan ke ndevzsoftwaredevelopers@gmail.com. Kami akan menanggapinya dalam jangka waktu yang diatur undang-undang.
 
 Privasi anak
 
