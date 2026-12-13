@@ -1,0 +1,95 @@
+Kebijakan Privasi NusaVpn
+
+Tanggal berlaku: Dec 13, 2026
+
+Pendahuluan
+
+Kebijakan privasi ini menjelaskan bagaimana aplikasi Android NusaVpn mengakses, mengumpulkan, menggunakan, membagikan, dan menghapus data pengguna.
+
+NusaVpn dikelola oleh [nama developer, sama persis dengan yang tampil di Google Play] ("kami"). Harap baca kebijakan ini sebelum menggunakan aplikasi.
+
+Penggunaan VpnService
+
+NusaVpn adalah aplikasi VPN. Aplikasi memakai VpnService Android untuk membuat terowongan (tunnel) terenkripsi dari perangkat Anda ke server VPN, dan ini merupakan fungsi intinya.
+
+- Lalu lintas antara perangkat Anda dan server VPN dienkripsi.
+- Kami tidak memakai VpnService untuk mengumpulkan data pribadi atau sensitif tanpa pemberitahuan dan persetujuan Anda.
+- Kami tidak mengalihkan atau memanipulasi lalu lintas aplikasi lain untuk tujuan monetisasi.
+
+Data yang tidak kami catat
+
+Saat Anda terhubung ke VPN, kami tidak mencatat atau menyimpan:
+
+- situs dan layanan yang Anda kunjungi
+- isi lalu lintas internet Anda
+- permintaan DNS
+- alamat IP tujuan
+- riwayat waktu koneksi yang dapat dikaitkan dengan Anda
+
+NusaVpn tidak mengharuskan Anda membuat akun. [hapus kalimat ini jika aplikasi memakai login]
+
+Data yang kami proses
+
+| Data | Tujuan | Penyimpanan |
+| Alamat IP Anda | Membuat dan menjaga koneksi VPN | Hanya selama sesi |
+| Pengaturan aplikasi dan konfigurasi server | Menjalankan aplikasi sesuai pilihan Anda | Di perangkat Anda |
+| Daftar aplikasi terpasang [hapus jika tidak ada fitur pilih aplikasi] | Memilih aplikasi yang lewat VPN | Dibaca di perangkat, tidak dikirim |
+| Laporan crash, model perangkat, versi Android dan aplikasi [hapus jika tidak dipakai] | Memperbaiki bug dan menjaga stabilitas | Di layanan Firebase |
+| ID iklan, alamat IP (perkiraan lokasi), interaksi iklan dan diagnostik [hapus jika tanpa iklan] | Menampilkan dan mengukur iklan | Di layanan Google AdMob |
+| Token notifikasi [hapus jika tanpa notifikasi] | Mengirim notifikasi | Di layanan Firebase |
+| Alamat email dan isi pesan, jika Anda menghubungi kami | Menjawab pertanyaan dan permintaan | Paling lama [12 bulan] |
+
+Berbagi data dan layanan pihak ketiga
+
+Kami tidak menjual data pribadi Anda. Layanan berikut dapat memproses data sesuai kebijakan privasinya masing-masing
+
+- Firebase Crashlytics untuk laporan crash
+- Firebase Cloud Messaging untuk notifikasi
+
+Selain itu, kami hanya membagikan data jika diwajibkan oleh hukum yang berlaku.
+
+Keamanan data
+
+- Koneksi VPN dienkripsi dari perangkat Anda sampai server VPN.
+- Data ke layanan pendukung dikirim melalui HTTPS/TLS.
+- Akses ke server dibatasi untuk pengelola yang berwenang.
+
+Tidak ada metode pengiriman atau penyimpanan data yang 100% aman. Kami menerapkan langkah yang wajar untuk melindungi data Anda.
+
+Penyimpanan dan penghapusan data
+
+- Alamat IP hanya diproses selama sesi VPN dan tidak disimpan setelah koneksi diputus.
+- Pengaturan di perangkat terhapus saat Anda menghapus data aplikasi atau mencopot aplikasi.
+- Data crash dan iklan disimpan Google sesuai masa retensinya.
+- Email dukungan dihapus paling lama [12 bulan] setelah masalah selesai.
+
+Untuk meminta penghapusan data, kirim email ke [email kontak]. Anda juga dapat mereset atau menghapus ID iklan melalui pengaturan privasi Android.
+
+Hak Anda
+
+Sesuai Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi, Anda berhak:
+
+- mengetahui bagaimana data Anda diproses
+- mengakses dan mendapat salinan data Anda
+- memperbaiki data yang tidak akurat
+- meminta penghapusan data
+- menarik persetujuan
+- mengajukan keberatan atau meminta pembatasan pemrosesan
+
+Kirim permintaan ke [email kontak]. Kami akan menanggapinya dalam jangka waktu yang diatur undang-undang.
+
+Privasi anak
+
+NusaVpn tidak ditujukan untuk anak di bawah [18] tahun, dan kami tidak dengan sengaja mengumpulkan data mereka. Orang tua atau wali yang mengetahui anaknya memberikan data kepada kami dapat menghubungi kami agar data itu dihapus.
+
+Perubahan kebijakan
+
+Kami dapat memperbarui kebijakan ini. Versi terbaru selalu tersedia di halaman ini dengan tanggal berlaku yang baru. Perubahan penting akan kami beritahukan melalui aplikasi.
+
+Hubungi kami
+
+Untuk pertanyaan atau permintaan terkait privasi:
+
+- Aplikasi: NusaVpn
+- Pengembang: NXPROJECTS
+- Email: ndevzsoftwaredevelopers@gmail.com
